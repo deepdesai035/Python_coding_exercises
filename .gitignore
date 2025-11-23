@@ -1,0 +1,23 @@
+# Python 
+__pycache__/ 
+*.py[cod] 
+*.so 
+.Python 
+env/ 
+.venv/ 
+venv/ 
+myenv/ 
+ECHO is on.
+# Jupyter checkpoints 
+.ipynb_checkpoints/ 
+ECHO is on.
+# VS Code 
+.vscode/ 
+ECHO is on.
+# Byte-compiled / caches 
+*.egg-info/ 
+dist/ 
+build/ 
+ECHO is on.
+# Optional large files 
+*.sqlite3 
